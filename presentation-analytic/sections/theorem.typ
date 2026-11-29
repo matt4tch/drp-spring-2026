@@ -55,14 +55,28 @@ $
       & norm(g^((q)))_K <=C q! r^(-q)                            && "(by Proposition 3.2)"
 $
 
-== The limit equals its Taylor series locally
+== Taylor remainder bound
 
 Fix $x$ with $abs(x-x_0)<min{s,r}$. Since $abs(x-x_0)<s$, every point
 between $x_0$ and $x$ lies in $K=[x_0-s,x_0+s]$.
-Let $T_N (x)=sum_(q=0)^N frac(g^((q)) (x_0), q!)(x-x_0)^q$. Then
+Let
 $
-  abs(g(x)-T_N (x)) & <=frac(norm(g^((N+1)))_K, (N+1)!) abs(x-x_0)^(N+1) && "(Taylor remainder bound)" \
-                    & <=C lr((frac(abs(x-x_0), r)))^(N+1)                && ("slide 3.4 with" q=N+1).
+  T_N (x)=sum_(q=0)^N frac(g^((q)) (x_0), q!)(x-x_0)^q.
+$
+
+Taylor's theorem gives
+$
+  abs(g(x)-T_N (x)) <= frac(norm(g^((N+1)))_K, (N+1)!) abs(x-x_0)^(N+1).
+$
+
+== The limit equals its Taylor series locally
+
+By slide 3.4 with $q=N+1$,
+$
+  abs(g(x)-T_N (x)) & <= frac(C (N+1)! r^(-(N+1)), (N+1)!) abs(x-x_0)^(N+1) \
+                    & = frac(C cancel(cross: #true, (N+1)!) r^(-(N+1)),
+                        cancel(cross: #true, (N+1)!)) abs(x-x_0)^(N+1) \
+                    & = C lr((frac(abs(x-x_0), r)))^(N+1).
 $
 
 Since $abs(x-x_0)/r<1$, the bound tends to zero as $N -> oo$.
