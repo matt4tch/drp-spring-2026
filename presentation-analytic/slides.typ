@@ -62,3 +62,8 @@
 #include "sections/recap.typ"
 #include "sections/directions.typ"
 #include "sections/theorem.typ"
+
+#set text(size: 25pt)
+#focus-slide[
+  Questions?
+]
