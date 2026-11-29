@@ -8,9 +8,8 @@
 For compact interval $K subset RR$, define $norm(f)_K := sup_(x in K) abs(f(x))$.
 
 #thm(variant: [Proposition 2 · Local derivative estimates])[
-  Let $m >=1$ and $L=sum_(j=0)^m a_j D^j$.
-  Suppose $f,a_0,dots,a_m$ are real analytic on $RR$, $a_m$ is not identically
-  zero, and $sup_(n>=0) abs((L^n f)(x))<oo$ for every $x in RR$.
+  Let $m >=1$ and let $L=sum_(j=0)^m a_j D^j$ have order $m$.
+  Suppose $f,a_0,dots,a_m$ are real analytic on $RR$, and $sup_(n>=0) abs((L^n f)(x))<oo$ for every $x in RR$.
   For each compact interval $K ⊆ RR$, there exist $C,r>0$ such that
   $
     norm((L^n f)^((q)))_K<=C q! r^(-q) quad (n,q >=0).
@@ -37,7 +36,7 @@ Proposition 2 supplies the derivative bounds.
   #set text(size: 21pt)
   Fix $x in RR$. By Lemma 3, for each $0<=j<=m$, $(L^n f)^((j)) (x) -> g^((j)) (x) quad (suit.spade)$.
   $
-    g(x) & =lim_(n->oo) (L compose L^(n)f)(x)                      && "(by pointwise convergence)" \
+    g(x) & =lim_(n->oo) (L^(n+1)f)(x)                              && "(by pointwise convergence)" \
          & =lim_(n->oo) sum_(j=0)^m a_j (x)(L^n f)^((j)) (x) quad  && ("applying" L "to" L^n f) \
          & =sum_(j=0)^m a_j (x) lim_(n->oo) (L^n f)^((j)) (x) quad && "(by linearity of limits)" \
          & =sum_(j=0)^m a_j (x)g^((j)) (x)                         && ("by" (suit.spade)) \
