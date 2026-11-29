@@ -27,8 +27,7 @@ Thus, when the leading coefficient is allowed to vanish, the limit need not be c
 
 == When the order exceeds one
 
-Define $L_2 h:=D^3 h$ for $h in C^oo (RR)$.
-Its leading coefficient is identically $1$, so it is nowhere zero.
+Define $L_2:=D^3$. Its leading coefficient is identically $1$, so it is nowhere zero.
 
 // The proposed construction equals zero near -1 and exp(x)-1 near 1.
 // Continue those same formulas on the two exterior half-lines.
