@@ -6,16 +6,16 @@
 == Uniform derivative bounds for the iterates
 
 #thm(variant: [Proposition 3.2 · Local derivative estimates])[
-  Let $I$ be an open interval, $m in NN without {0}$, and $L=sum_(j=0)^m a_j D^j$.
+  Let $I$ be an open interval, $m >=1$, and $L=sum_(j=0)^m a_j D^j$.
   Suppose $f,a_0,dots,a_m$ are real analytic on $I$, $a_m$ is not identically
-  zero, and $sup_(n in NN_0) abs((L^n f)(x))<oo$ for every $x in I$.
+  zero, and $sup_(n>=0) abs((L^n f)(x))<oo$ for every $x in I$.
   For each compact interval $K ⊆ I$, there exist $C,r>0$ such that
   $
-    norm((L^n f)^((q)))_K<=C q! r^(-q) quad (n,q in NN_0).
+    norm((L^n f)^((q)))_K<=C q! r^(-q) quad (n,q >=0).
   $
 ]
 
-Since $(L^n f)(x) -> g(x)$ for every $x in I$, the iterates satisfy the
+Since $L^n f -> g$ pointwise, the iterates satisfy the
 pointwise boundedness hypothesis.
 
 // Presenter prompt: keep this as a roadmap; add a backup slide for a claim if needed.
@@ -24,9 +24,9 @@ pointwise boundedness hypothesis.
 
 #thm(variant: [Lemma 2.2 · Pointwise convergence and local derivative bounds])[
   Suppose $v_n in C^oo (I)$ converge pointwise to $g$ on $I$.
-  If $sup_(n in NN_0) norm(v_n^((j)))_K<oo$ for each compact interval
-  $K ⊆ I$ and each $j in NN_0$, then $g in C^oo (I)$ and
-  $v_n^((j)) -> g^((j))$ locally uniformly on $I$ for every $j in NN_0$.
+  If $sup_(n>=0) norm(v_n^((j)))_K<oo$ for each compact interval
+  $K ⊆ I$ and each $j>=0$, then $g in C^oo (I)$ and
+  $v_n^((j)) -> g^((j))$ locally uniformly on $I$ for every $j>=0$.
 ]
 
 Take $v_n=L^n f$. Theorem 3.3 assumes pointwise convergence, and
@@ -64,9 +64,8 @@ Fix $x$ with $abs(x-x_0)<min{s,r}$. Since $abs(x-x_0)<s$, every point
 between $x_0$ and $x$ lies in $K=[x_0-s,x_0+s]$.
 Let $T_N (x)=sum_(q=0)^N frac(g^((q)) (x_0), q!)(x-x_0)^q$. Then
 $
-  abs(g(x)-T_N (x))
-    & <=frac(norm(g^((N+1)))_K,(N+1)!) abs(x-x_0)^(N+1) && "(Taylor remainder bound)" \
-    & <=C lr((frac(abs(x-x_0), r)))^(N+1) && ("slide 3.4 with" q=N+1).
+  abs(g(x)-T_N (x)) & <=frac(norm(g^((N+1)))_K, (N+1)!) abs(x-x_0)^(N+1) && "(Taylor remainder bound)" \
+                    & <=C lr((frac(abs(x-x_0), r)))^(N+1)                && ("slide 3.4 with" q=N+1).
 $
 
 Since $abs(x-x_0)/r<1$, the bound tends to zero as $N -> oo$.
