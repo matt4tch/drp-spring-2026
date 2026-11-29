@@ -51,7 +51,7 @@
 
 #set text(size: 23pt)
 
-#title-slide(authors: ([Matthew Tchouikine], [Jake Bradley Edmonstone]))
+#title-slide(authors: ([Matthew Tchouikine], [Jake Edmonstone]))
 
 // Set to false to omit the optional counterexample slides.
 #let include-counterexample = true
