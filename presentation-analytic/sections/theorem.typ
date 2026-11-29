@@ -15,9 +15,6 @@
   $
 ]
 
-Since $L^n f -> g$ pointwise, the iterates satisfy the
-pointwise boundedness hypothesis.
-
 // Presenter prompt: keep this as a roadmap; add a backup slide for a claim if needed.
 
 == The derivatives converge locally uniformly
