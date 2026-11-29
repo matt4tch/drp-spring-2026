@@ -7,28 +7,32 @@
 #grid(
   columns: (1fr, 1fr),
   column-gutter: 18pt,
-  row-gutter: 5pt,
   align: center + horizon,
-  link("https://mathoverflow.net/q/413165", image(
-    "../../presentation/assets/mathoverflow/paul-cusson-badge.png",
-    height: 31pt,
-    alt: "Paul Cusson’s MathOverflow question",
-  )),
-  link("https://mathoverflow.net/a/413247", image(
-    "../../presentation/assets/mathoverflow/terence-tao-badge.png",
-    height: 31pt,
-    alt: "Terence Tao’s MathOverflow answer",
-  )),
-
-  image(
-    "../../presentation/assets/mathoverflow/question-crop-left-tight.png",
-    width: 100%,
-    alt: "Paul Cusson’s question on limits of successive derivatives.",
+  stack(
+    spacing: 3pt,
+    link("https://mathoverflow.net/q/413165", image(
+      "../../presentation/assets/mathoverflow/paul-cusson-badge.png",
+      height: 31pt,
+      alt: "Paul Cusson’s MathOverflow question",
+    )),
+    image(
+      "../../presentation/assets/mathoverflow/question-crop-left-tight.png",
+      width: 100%,
+      alt: "Paul Cusson’s question on limits of successive derivatives.",
+    ),
   ),
-  image(
-    "../../presentation/assets/mathoverflow/tao-theorem.png",
-    width: 100%,
-    alt: "The analyticity theorem from Terence Tao’s answer.",
+  stack(
+    spacing: 3pt,
+    link("https://mathoverflow.net/a/413247", image(
+      "../../presentation/assets/mathoverflow/terence-tao-badge.png",
+      height: 31pt,
+      alt: "Terence Tao’s MathOverflow answer",
+    )),
+    image(
+      "../../presentation/assets/mathoverflow/tao-theorem.png",
+      width: 100%,
+      alt: "The analyticity theorem from Terence Tao’s answer.",
+    ),
   ),
 )
 
