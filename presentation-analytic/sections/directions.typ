@@ -16,23 +16,23 @@ What happens when
 
 For $h in C^oo (RR)$, define
 $
-  (L_2 h)(x):=-frac(x^3, 2)h'(x)+(1-x^2)h(x) quad (x in RR).
+  (L_1 h)(x):=-frac(x^3, 2)h'(x)+(1-x^2)h(x) quad (x in RR).
 $
 Take the smooth input $f(0)=1$, $f(x)=1-e^(-1/x^2)$ for $x!=0$.
 Its iterates satisfy
 $
-  (L_2^n f)(x) -> cases(1 & "if" x=0, 0 & "if" x!=0).
+  (L_1^n f)(x) -> cases(1 & "if" x=0, 0 & "if" x!=0).
 $
 Thus, when the leading coefficient is allowed to vanish, the limit need not be continuous (let alone smooth).
 
 == When the order exceeds one
 
-Define $L_3 h:=D^3 h$ for $h in C^oo (RR)$.
+Define $L_2 h:=D^3 h$ for $h in C^oo (RR)$.
 Its leading coefficient is identically $1$, so it is nowhere zero.
 
 // The proposed construction equals zero near -1 and exp(x)-1 near 1.
 // Continue those same formulas on the two exterior half-lines.
-*Claim.* There exists $f in C^oo (RR)$ such that $L_3^n f -> g$ pointwise yet $g in.not C^1 (RR)$.
+*Claim.* There exists $f in C^oo (RR)$ such that $L_2^n f -> g$ pointwise yet $g in.not C^1 (RR)$.
 
 == Strengthening the assumptions
 

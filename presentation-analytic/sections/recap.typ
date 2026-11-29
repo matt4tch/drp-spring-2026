@@ -36,7 +36,7 @@ For $f in C^oo (RR)$, define $D f:=f'$. If $D^n f -> g$ pointwise, must $g$ be s
 
 == What the previous DRP established
 
-For $L_1=a D+b$ and smooth $f,a,b$ with $a$ nowhere zero,
+For $L=a D+b$ and smooth $f,a,b$ with $a$ nowhere zero,
 $
-  L_1^n f -> g "pointwise" quad ==> quad g in C^oo (RR), quad L_1 g=g.
+  L^n f -> g "pointwise" quad ==> quad g in C^oo (RR), quad L g=g.
 $
