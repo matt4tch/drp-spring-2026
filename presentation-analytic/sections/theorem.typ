@@ -37,7 +37,7 @@ Proposition 2 supplies the derivative bounds.
   #set text(size: 21pt)
   Fix $x in RR$. By Lemma 3, for each $0<=j<=m$, $(L^n f)^((j)) (x) -> g^((j)) (x) quad (suit.spade)$.
   $
-    g(x) & =lim_(n->oo) (L^(n+1) f)(x)                             && "(by pointwise convergence)" \
+    g(x) & =lim_(n->oo) (L compose L^(n)f)(x)                      && "(by pointwise convergence)" \
          & =lim_(n->oo) sum_(j=0)^m a_j (x)(L^n f)^((j)) (x) quad  && ("applying" L "to" L^n f) \
          & =sum_(j=0)^m a_j (x) lim_(n->oo) (L^n f)^((j)) (x) quad && "(by linearity of limits)" \
          & =sum_(j=0)^m a_j (x)g^((j)) (x)                         && ("by" (suit.spade)) \
