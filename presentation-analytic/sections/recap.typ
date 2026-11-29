@@ -32,7 +32,7 @@
   ),
 )
 
-For $f in C^oo (RR)$, define $D f:=f'$. If $D^n f -> g$ pointwise, must $g$ be smooth and satisfy $D g=g$?
+For $f in C^oo (RR)$, define $D := dif / (dif x)$. If $D^n f -> g$ pointwise, must $g$ be smooth and satisfy $D g=g$?
 
 == What the previous DRP established
 
