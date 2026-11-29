@@ -38,9 +38,5 @@ For $f in C^oo (RR)$, define $D f:=f'$. If $D^n f -> g$ pointwise, must $g$ be s
 
 For $L_1=a D+b$ and smooth $f,a,b$ with $a$ nowhere zero,
 $
-  D^n f -> g "pointwise" quad ==> quad g in C^oo (RR), quad D g=g.
+  L_1^n f -> g "pointwise" quad ==> quad g in C^oo (RR), quad L_1 g=g.
 $
-
-A change of variable and an integrating factor turn the iterates $D^n f$
-into successive derivatives of a single function. We then apply the
-ordinary-derivative result and translate the conclusion back to $g$.
