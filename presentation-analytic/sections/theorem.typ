@@ -57,18 +57,21 @@ $
       & norm(g^((q)))_K <=C q! r^(-q) quad "("suit.heart.filled")" && "(by Proposition 2)"
 $
 
-== Taylor polynomial of $g$
+== Taylor polynomial and derivative bound
 
-Fix $x$ with $abs(x-x_0)<min{s,r}$. Since $abs(x-x_0)<s$, every point
-between $x_0$ and $x$ lies in $K=[x_0-s,x_0+s]$.
-Let
+For each $N>=0$, define
 $
   T_N (x)=sum_(q=0)^N frac(g^((q)) (x_0), q!)(x-x_0)^q.
 $
 
+The derivative bound with $q=N+1$ gives
+$
+  norm(g^((N+1)))_K <= C (N+1)! r^(-(N+1)).
+$
+
 == The limit equals its Taylor series locally
 
-For the same $x$ and $K$,
+For every $x$ with $abs(x-x_0)<min{s,r}$,
 $
   abs(g(x)-T_N (x)) & <= frac(norm(g^((N+1)))_K, (N+1)!) abs(x-x_0)^(N+1)        && "(Taylor remainder bound)" \
                     & <= frac(C (N+1)! r^(-(N+1)), (N+1)!) abs(x-x_0)^(N+1) quad && (suit.heart "with" q=N+1) \
