@@ -53,6 +53,12 @@
 
 #title-slide(authors: ([Matthew Tchouikine], [Jake Edmonstone]))
 
+#slide(config: config-page(header: none))[
+  #text(size: 30pt, weight: "bold", fill: theme-primary)[AI usage acknowledgement]
+
+  We used OpenAI's Astra model to produce all results and counterexamples that were studied in this term's project.
+]
+
 #include "sections/recap.typ"
 #include "sections/directions.typ"
 #include "sections/theorem.typ"
