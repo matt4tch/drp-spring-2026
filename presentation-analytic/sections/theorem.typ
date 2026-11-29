@@ -51,7 +51,7 @@ Proposition 3.2 supplies the derivative bounds.
 == Derivative bounds for the limit
 
 Fix $x_0 in RR$ and $K=[x_0-s,x_0+s]$, where $s>0$.
-For each $q in NN_0$,
+For each $q >= 0$,
 $
       & g^((q)) =lim_(n->oo) (L^n f)^((q)) quad "uniformly on" K && "(by Lemma 2.2)" \
   ==> & norm(g^((q)))_K =lim_(n->oo) norm((L^n f)^((q)))_K       && "(by continuity of the sup seminorm)" \
