@@ -6,10 +6,10 @@
 == Uniform derivative bounds for the iterates
 
 #thm(variant: [Proposition 3.2 · Local derivative estimates])[
-  Let $I$ be an open interval, $m >=1$, and $L=sum_(j=0)^m a_j D^j$.
-  Suppose $f,a_0,dots,a_m$ are real analytic on $I$, $a_m$ is not identically
-  zero, and $sup_(n>=0) abs((L^n f)(x))<oo$ for every $x in I$.
-  For each compact interval $K ⊆ I$, there exist $C,r>0$ such that
+  Let $m >=1$ and $L=sum_(j=0)^m a_j D^j$.
+  Suppose $f,a_0,dots,a_m$ are real analytic on $RR$, $a_m$ is not identically
+  zero, and $sup_(n>=0) abs((L^n f)(x))<oo$ for every $x in RR$.
+  For each compact interval $K ⊆ RR$, there exist $C,r>0$ such that
   $
     norm((L^n f)^((q)))_K<=C q! r^(-q) quad (n,q >=0).
   $
@@ -23,10 +23,10 @@ pointwise boundedness hypothesis.
 == The derivatives converge locally uniformly
 
 #thm(variant: [Lemma 2.2 · Pointwise convergence and local derivative bounds])[
-  Suppose $v_n in C^oo (I)$ converge pointwise to $g$ on $I$.
+  Suppose $v_n in C^oo (RR)$ converge pointwise to $g$.
   If $sup_(n>=0) norm(v_n^((j)))_K<oo$ for each compact interval
-  $K ⊆ I$ and each $j>=0$, then $g in C^oo (I)$ and
-  $v_n^((j)) -> g^((j))$ locally uniformly on $I$ for every $j>=0$.
+  $K ⊆ RR$ and each $j>=0$, then $g in C^oo (RR)$ and
+  $v_n^((j)) -> g^((j))$ locally uniformly for every $j>=0$.
 ]
 
 Take $v_n=L^n f$. Theorem 3.3 assumes pointwise convergence, and
@@ -36,7 +36,7 @@ Proposition 3.2 supplies the derivative bounds.
 
 #[
   #set text(size: 21pt)
-  Fix $x in I$. By Lemma 2.2, for each $0<=j<=m$, $(L^n f)^((j)) (x) -> g^((j)) (x) quad (*)$.
+  Fix $x in RR$. By Lemma 2.2, for each $0<=j<=m$, $(L^n f)^((j)) (x) -> g^((j)) (x) quad (*)$.
   $
     g(x) & =lim_(n->oo) (L^(n+1) f)(x)                             && "(by pointwise convergence)" \
          & =lim_(n->oo) sum_(j=0)^m a_j (x)(L^n f)^((j)) (x) quad  && ("applying" L "to" L^n f) \
@@ -45,12 +45,12 @@ Proposition 3.2 supplies the derivative bounds.
          & =(L g)(x)                                               && ("by definition of" L)
   $
 
-  Since $x in I$ was arbitrary, $L g=g$ on $I$.
+  Since $x$ was arbitrary, $L g=g$.
 ]
 
 == Derivative bounds for the limit
 
-Fix $x_0 in I$ and $K=[x_0-s,x_0+s] ⊆ I$, where $s>0$.
+Fix $x_0 in RR$ and $K=[x_0-s,x_0+s]$, where $s>0$.
 For each $q in NN_0$,
 $
       & g^((q)) =lim_(n->oo) (L^n f)^((q)) quad "uniformly on" K && "(by Lemma 2.2)" \
@@ -69,4 +69,4 @@ $
 $
 
 Since $abs(x-x_0)/r<1$, the bound tends to zero as $N -> oo$.
-Thus $T_N (x) -> g(x)$ near every $x_0 in I$, so $g$ is real analytic.
+Thus $T_N (x) -> g(x)$ near every $x_0 in RR$, so $g$ is real analytic.

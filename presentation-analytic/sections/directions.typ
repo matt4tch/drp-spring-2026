@@ -27,20 +27,22 @@ Thus, when the leading coefficient is allowed to vanish, the limit need not be c
 
 == When the order exceeds one
 
-On $I=(-1,1)$, define $L_3 h:=D^3 h$ for $h in C^oo (I)$.
+Define $L_3 h:=D^3 h$ for $h in C^oo (RR)$.
 Its leading coefficient is identically $1$, so it is nowhere zero.
 
-*Claim.* There exists $f in C^oo (I)$ such that $L_3^n f -> g$ pointwise yet $g in.not C^1 (I)$.
+// The proposed construction equals zero near -1 and exp(x)-1 near 1.
+// Continue those same formulas on the two exterior half-lines.
+*Claim.* There exists $f in C^oo (RR)$ such that $L_3^n f -> g$ pointwise yet $g in.not C^1 (RR)$.
 
 == Strengthening the assumptions
 
 #thm(variant: [Theorem 3.3 · Analytic fixed-point limits])[
-  Let $I ⊆ RR$ be a nonempty open interval. Let $m >=1$ and define
+  Let $m >=1$ and define
   $
     L=sum_(j=0)^m a_j D^j
   $
-  where $a_0,dots,a_m$ are real analytic on $I$ and $a_m$ is not
-  identically zero. If $f:I->RR$ is real analytic and $L^n f$
+  where $a_0,dots,a_m$ are real analytic on $RR$ and $a_m$ is not
+  identically zero. If $f:RR->RR$ is real analytic and $L^n f$
   converges pointwise to $g$, then
   + $L g=g$.
   + $g$ is real analytic.
