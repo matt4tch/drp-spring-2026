@@ -14,28 +14,24 @@ What happens when
 
 == When the leading coefficient vanishes
 
-For $h in C^oo (RR)$, define
+For $f in C^oo (RR)$, define
 $
-  (L_1 h)(x):=-frac(x^3, 2)h'(x)+(1-x^2)h(x) quad (x in RR).
+  (L_1 f)(x):=-frac(x^3, 2)f'(x)+(1-x^2)f(x) quad (x in RR).
 $
-Take the smooth input $f(0)=1$, $f(x)=1-e^(-1/x^2)$ for $x!=0$.
+Take the smooth input $h(0)=1$, $h(x)=1-e^(-1/x^2)$ for $x!=0$.
 Its iterates satisfy
 $
-  (L_1^n f)(x) -> cases(1 & "if" x=0, 0 & "if" x!=0).
+  (L_1^n h)(x) -> cases(1 & "if" x=0, 0 & "if" x!=0).
 $
 Thus, when the leading coefficient is allowed to vanish, the limit need not be continuous (let alone smooth).
 
 == When the order exceeds one
 
-Define $L_2:=D^3$. Its leading coefficient is identically $1$, so it is nowhere zero.
-
-// The proposed construction equals zero near -1 and exp(x)-1 near 1.
-// Continue those same formulas on the two exterior half-lines.
-*Claim.* There exists $f in C^oo (RR)$ such that $L_2^n f -> g$ pointwise yet $g in.not C^1 (RR)$.
+Define $L_2:=D^3$. Its leading coefficient is identically $1$, so it is nowhere zero. There exists an $h in C^oo (RR)$ such that $L_2^n h$ converges to a discontinuous limit.
 
 == Strengthening the assumptions
 
-#thm(variant: [Theorem 3.3 · Analytic fixed-point limits])[
+#thm(variant: [Theorem 1 · Analytic fixed-point limits])[
   Let $m >=1$ and define
   $
     L=sum_(j=0)^m a_j D^j

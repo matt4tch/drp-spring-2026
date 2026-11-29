@@ -1,11 +1,13 @@
 #import "@preview/touying:0.7.4": *
 #import "../../styles/slides.typ": thm
 
-= Proof of Theorem 3.3
+= Proof of Theorem 1
 
 == Uniform derivative bounds for the iterates
 
-#thm(variant: [Proposition 3.2 · Local derivative estimates])[
+For compact interval $K subset RR$, define $norm(f)_K := sup_(x in K) abs(f(x))$.
+
+#thm(variant: [Proposition 2 · Local derivative estimates])[
   Let $m >=1$ and $L=sum_(j=0)^m a_j D^j$.
   Suppose $f,a_0,dots,a_m$ are real analytic on $RR$, $a_m$ is not identically
   zero, and $sup_(n>=0) abs((L^n f)(x))<oo$ for every $x in RR$.
@@ -19,26 +21,26 @@
 
 == The derivatives converge locally uniformly
 
-#thm(variant: [Lemma 2.2 · Pointwise convergence and local derivative bounds])[
+#thm(variant: [Lemma 3 · Pointwise convergence and local derivative bounds])[
   Suppose $v_n in C^oo (RR)$ converge pointwise to $g$.
   If $sup_(n>=0) norm(v_n^((j)))_K<oo$ for each compact interval
   $K ⊆ RR$ and each $j>=0$, then $g in C^oo (RR)$ and
   $v_n^((j)) -> g^((j))$ locally uniformly for every $j>=0$.
 ]
 
-Take $v_n=L^n f$. Theorem 3.3 assumes pointwise convergence, and
-Proposition 3.2 supplies the derivative bounds.
+Take $v_n=L^n f$. Theorem 1 assumes pointwise convergence, and
+Proposition 2 supplies the derivative bounds.
 
 == The limit satisfies $L g=g$
 
 #[
   #set text(size: 21pt)
-  Fix $x in RR$. By Lemma 2.2, for each $0<=j<=m$, $(L^n f)^((j)) (x) -> g^((j)) (x) quad (*)$.
+  Fix $x in RR$. By Lemma 3, for each $0<=j<=m$, $(L^n f)^((j)) (x) -> g^((j)) (x) quad (suit.spade)$.
   $
     g(x) & =lim_(n->oo) (L^(n+1) f)(x)                             && "(by pointwise convergence)" \
          & =lim_(n->oo) sum_(j=0)^m a_j (x)(L^n f)^((j)) (x) quad  && ("applying" L "to" L^n f) \
          & =sum_(j=0)^m a_j (x) lim_(n->oo) (L^n f)^((j)) (x) quad && "(by linearity of limits)" \
-         & =sum_(j=0)^m a_j (x)g^((j)) (x)                         && ("by" (*)) \
+         & =sum_(j=0)^m a_j (x)g^((j)) (x)                         && ("by" (suit.spade)) \
          & =(L g)(x)                                               && ("by definition of" L)
   $
 
@@ -50,9 +52,9 @@ Proposition 3.2 supplies the derivative bounds.
 Fix $x_0 in RR$ and $K=[x_0-s,x_0+s]$, where $s>0$.
 For each $q >= 0$,
 $
-      & g^((q)) =lim_(n->oo) (L^n f)^((q)) quad "uniformly on" K && "(by Lemma 2.2)" \
-  ==> & norm(g^((q)))_K =lim_(n->oo) norm((L^n f)^((q)))_K       && "(by continuity of the sup seminorm)" \
-      & norm(g^((q)))_K <=C q! r^(-q)                            && "(by Proposition 3.2)"
+      & g^((q)) =lim_(n->oo) (L^n f)^((q)) quad "uniformly on" K   && "(by Lemma 3)" \
+  ==> & norm(g^((q)))_K =lim_(n->oo) norm((L^n f)^((q)))_K         && "(by continuity of the sup seminorm)" \
+      & norm(g^((q)))_K <=C q! r^(-q) quad "("suit.heart.filled")" && "(by Proposition 2)"
 $
 
 == Taylor polynomial of $g$
@@ -68,8 +70,8 @@ $
 
 For the same $x$ and $K$,
 $
-  abs(g(x)-T_N (x)) & <= frac(norm(g^((N+1)))_K, (N+1)!) abs(x-x_0)^(N+1) && "(Taylor remainder bound)" \
-                    & <= frac(C (N+1)! r^(-(N+1)), (N+1)!) abs(x-x_0)^(N+1) quad && ("slide 3.4 with" q=N+1) \
+  abs(g(x)-T_N (x)) & <= frac(norm(g^((N+1)))_K, (N+1)!) abs(x-x_0)^(N+1)        && "(Taylor remainder bound)" \
+                    & <= frac(C (N+1)! r^(-(N+1)), (N+1)!) abs(x-x_0)^(N+1) quad && (suit.heart "with" q=N+1) \
                     & = C lr((frac(abs(x-x_0), r)))^(N+1).
 $
 
