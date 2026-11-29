@@ -53,13 +53,6 @@
 
 #title-slide(authors: ([Matthew Tchouikine], [Jake Edmonstone]))
 
-// Set to false to omit the optional counterexample slides.
-#let include-counterexample = true
-
 #include "sections/recap.typ"
 #include "sections/directions.typ"
 #include "sections/theorem.typ"
-#if include-counterexample {
-  include "sections/counterexample.typ"
-}
-#include "sections/closing.typ"
