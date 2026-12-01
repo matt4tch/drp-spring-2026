@@ -12,7 +12,7 @@
     g & =lim_(n->oo) L^(n+1) f                              && "(by definition of" g")" \
       & =lim_(n->oo) sum_(j=0)^m a_j dot (L^n f)^((j)) quad && ("applying" L "to" L^n f) \
       & =sum_(j=0)^m a_j dot lim_(n->oo) (L^n f)^((j)) quad && "(by linearity of limits)" \
-      & limits(=)^? sum_(j=0)^m a_j dot g^((j))             && ("by" (suit.spade)) \
+      & limits(=)^? sum_(j=0)^m a_j dot g^((j))             && ("by" suit.spade) \
       & =L g                                                && ("by definition of" L)
   $
   *What remains to prove.* $(L^n f)^((j)) -> g^(j)$ pointwise for all $0<=j<=m quad (suit.spade)$
@@ -40,11 +40,11 @@ For a compact interval $K subset.eq RR$, define $norm(f)_K := sup_(x in K) abs(f
 
 == Applying Lemma 2 to the iterates
 
-Take $v_n=L^n f$. We know $v_n -> g$ pointwise. With the derivative bounds
-required by Lemma 2, we obtain $v_n^((j)) -> g^((j))$ locally uniformly for
-every $j>=0$. In particular,
+Take $v_n=L^n f$. By assumption, $v_n -> g$ pointwise.
+If the bound $(suit.club)$ below holds, then
 $
-  v_n^((j)) -> g^((j)) "pointwise" quad (0<=j<=m)
+      & v_n^((j)) -> g^((j)) "locally uniformly for all" j>=0 && "(by Lemma 2)" \
+  ==> & v_n^((j)) -> g^((j)) "pointwise for all" 0<=j<=m      &&
 $
 which proves $(suit.spade)$.
 
