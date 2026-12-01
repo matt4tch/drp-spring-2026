@@ -3,38 +3,11 @@
 
 = Proof of Theorem 1
 
-== Uniform derivative bounds for the iterates
-
-For a compact interval $K subset.eq RR$, define $norm(f)_K := sup_(x in K) abs(f(x))$.
-
-#thm(variant: [Proposition 2 · Local derivative estimates])[
-  Let $m >=1$ and let $L=sum_(j=0)^m a_j D^j$ have order $m$.
-  Suppose $f,a_0,dots,a_m$ are real analytic on $RR$, and $sup_(n>=0) abs((L^n f)(x))<oo$ for every $x in RR$.
-  For each compact interval $K ⊆ RR$, there exist $C,r>0$ such that
-  $
-    norm((L^n f)^((q)))_K<=C q! r^(-q) quad (n,q >=0).
-  $
-]
-
-// Presenter prompt: keep this as a roadmap; add a backup slide for a claim if needed.
-
-== The derivatives converge locally uniformly
-
-#thm(variant: [Lemma 3 · Pointwise convergence and local derivative bounds])[
-  Suppose $v_n in C^oo (RR)$ converge pointwise to $g$.
-  If $sup_(n>=0) norm(v_n^((j)))_K<oo$ for each compact interval
-  $K ⊆ RR$ and each $j>=0$, then $g in C^oo (RR)$ and
-  $v_n^((j)) -> g^((j))$ locally uniformly for every $j>=0$.
-]
-
-Take $v_n=L^n f$. Theorem 1 assumes pointwise convergence, and
-Proposition 2 supplies the derivative bounds.
-
-== The limit satisfies $L g=g$
+== Reducing $L g=g$ to derivative convergence
 
 #[
   #set text(size: 21pt)
-  By Lemma 3, for each $0<=j<=m$, $(L^n f)^((j)) -> g^((j))$ pointwise $quad (suit.spade)$.
+  We have
   $
     g & =lim_(n->oo) L^(n+1) f                              && "(by definition of" g")" \
       & =lim_(n->oo) sum_(j=0)^m a_j dot (L^n f)^((j)) quad && ("applying" L "to" L^n f) \
@@ -42,6 +15,66 @@ Proposition 2 supplies the derivative bounds.
       & =sum_(j=0)^m a_j dot g^((j))                        && ("by" (suit.spade)) \
       & =L g                                                && ("by definition of" L)
   $
+  *What remains to prove.* $(L^n f)^((j)) -> g^(j)$ pointwise for all $0<=j<=m quad (suit.spade)$
+]
+
+// Presenter prompt: keep this as a roadmap; add a backup slide for a claim if needed.
+
+== A criterion for derivative convergence
+
+For a compact interval $K subset.eq RR$, define $norm(f)_K := sup_(x in K) abs(f(x))$.
+
+#thm(variant: [Lemma 2 · Local derivative convergence])[
+  Let $(v_n)_(n>=0)$ be a sequence in $C^oo (RR)$ converging pointwise to $g$.
+  Suppose that for every compact interval $K subset.eq RR$ and every $j >=0$,
+  $
+    sup_(n>=0) norm(v_n^((j)))_K < oo.
+  $
+  Then
+  #enum[
+    $g in C^oo (RR)$.
+  ][
+    $v_n^((j)) -> g^((j))$ locally uniformly for every $j>=0$.
+  ]
+]
+
+== Applying Lemma 2 to the iterates
+
+Take $v_n=L^n f$. We know $v_n -> g$ pointwise. With the derivative bounds
+required by Lemma 2, we obtain $v_n^((j)) -> g^((j))$ locally uniformly for
+every $j>=0$. In particular,
+$
+  v_n^((j)) -> g^((j)) "pointwise" quad (0<=j<=m)
+$
+which proves $(suit.spade)$.
+
+*What remains to prove.* For every compact interval $K ⊆ RR$ and every $j>=0$,
+$
+  sup_(n>=0) norm(v_n^((j)))_K < oo. quad (suit.club)
+$
+
+== Uniform derivative bounds for the iterates
+
+#text(size: 18.5pt)[
+  #thm(variant: [Proposition 3 · Local derivative estimates])[
+    Let $L$ have positive order and real-analytic coefficients. Let $f$ be
+    real analytic and write $v_n=L^n f$. Suppose $sup_(n>=0) abs(v_n (x))<oo$
+    for every $x in RR$. Then for each compact interval $K ⊆ RR$, there exist
+    $C,r>0$ such that
+    $
+      norm(v_n^((q)))_K<=C q! r^(-q) quad (n,q >=0).
+    $
+  ]
+]
+#text(size: 19.5pt)[
+  Since $(L^n f) -> g$ pointwise (by $suit.spade$), the iterates are pointwise bounded.
+  Fix a compact interval $K ⊆ RR$ and a derivative order $j$. The bound from
+  Proposition 3 is independent of $n$, so
+  $
+    sup_(n>=0) norm(v_n^((j)))_K
+    = sup_(n>=0) norm((L^n f)^((j)))_K <= C j! r^(-j) < oo
+  $
+  which proves $(suit.club)$.
 ]
 
 == Derivative bounds for the limit
