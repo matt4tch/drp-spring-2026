@@ -63,17 +63,17 @@ $
   T_N (x)=sum_(q=0)^N frac(g^((q)) (x_0), q!)(x-x_0)^q.
 $
 
-The derivative bound with $q=N+1$ gives
+The derivative bound ($suit.heart$) with $q=N+1$ gives, for all $x in K$
 $
-  norm(g^((N+1)))_K <= C (N+1)! r^(-(N+1)).
+  abs(g^((N+1))(x))<= norm(g^((N+1)))_K <= C (N+1)! r^(-(N+1))=:M
 $
 
 == The limit equals its Taylor series locally
 
 For every $x$ with $abs(x-x_0)<min{s,r}$,
 $
-  abs(g(x)-T_N (x)) & <= frac(norm(g^((N+1)))_K, (N+1)!) abs(x-x_0)^(N+1)        && "(Taylor remainder bound)" \
-                    & <= frac(C (N+1)! r^(-(N+1)), (N+1)!) abs(x-x_0)^(N+1) quad && (suit.heart "with" q=N+1) \
+  abs(g(x)-T_N (x)) & <= frac(M, (N+1)!) abs(x-x_0)^(N+1)                       && "(Taylor remainder bound)" \
+                    & = frac(C (N+1)! r^(-(N+1)), (N+1)!) abs(x-x_0)^(N+1) quad && \
                     & = C lr((frac(abs(x-x_0), r)))^(N+1).
 $
 
