@@ -53,7 +53,7 @@ For each $q >= 0$,
 $
       & g^((q)) =lim_(n->oo) (L^n f)^((q)) quad "uniformly on" K   && "(by Lemma 3)" \
   ==> & norm(g^((q)))_K =lim_(n->oo) norm((L^n f)^((q)))_K         && "(by continuity of the sup seminorm)" \
-      & norm(g^((q)))_K <=C q! r^(-q) quad "("suit.heart.filled")" && "(by Proposition 2)"
+      & norm(g^((q)))_K <=C q! r^(-q) quad "("suit.heart.filled")" && "(by Proposition 2, for some" C,r>0")"
 $
 
 == Taylor polynomial and derivative bound
