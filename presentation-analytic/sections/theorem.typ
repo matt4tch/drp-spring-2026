@@ -5,7 +5,7 @@
 
 == Uniform derivative bounds for the iterates
 
-For compact interval $K subset RR$, define $norm(f)_K := sup_(x in K) abs(f(x))$.
+For a compact interval $K subset.eq RR$, define $norm(f)_K := sup_(x in K) abs(f(x))$.
 
 #thm(variant: [Proposition 2 · Local derivative estimates])[
   Let $m >=1$ and let $L=sum_(j=0)^m a_j D^j$ have order $m$.
