@@ -44,3 +44,7 @@ For $L=a D+b$ and smooth $f,a,b$ with $a$ nowhere zero,
 $
   L^n f -> g "pointwise" quad ==> quad g in C^oo (RR), quad L g=g.
 $
+Also, for $k in {1,2}$ and smooth $f$,
+$
+  (x^k D)^n f -> g "pointwise" quad ==> quad g in C^oo (RR), quad (x^k D) g=g.
+$
