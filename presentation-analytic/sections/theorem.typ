@@ -62,16 +62,16 @@ $
     for every $x in RR$. Then for each compact interval $K ⊆ RR$, there exist
     $C,r>0$ such that
     $
-      norm((L^n f)^((q)))_K<=C q! r^(-q) quad (n,q >=0).
+      norm((L^n f)^((q)))_K<=C q! r^(-q) quad (forall n,q >=0).
     $
   ]
 ]
-#text(size: 19.5pt)[
+#text(size: 18.818692001pt)[
   Since $L^n f -> g$ pointwise, the iterates are pointwise bounded.
-  Fix a compact interval $K ⊆ RR$ and a derivative order $j$. The bound from
-  Lemma 3 is independent of $n$, so
+  Fix a compact interval $K ⊆ RR$ and a derivative order $j$. By Lemma 3, we have that for all $n>=0$,
   $
-    sup_(n>=0) norm((L^n f)^((j)))_K <= C j! r^(-j) < oo
+                   norm((L^n f)^((j)))_K & <= C j! r^(-j) \
+    ==> sup_(n>=0) norm((L^n f)^((j)))_K & <= C j! r^(-j) < oo
   $
   which proves $(suit.club)$.
 ]
