@@ -50,19 +50,19 @@ which proves $(suit.spade)$.
 
 *What remains to prove.* For every compact interval $K ⊆ RR$ and every $j>=0$,
 $
-  sup_(n>=0) norm(v_n^((j)))_K < oo. quad (suit.club)
+  sup_(n>=0) norm((L^n f)^((j)))_K < oo. quad (suit.club)
 $
 
 == Uniform derivative bounds for the iterates
 
 #text(size: 18.5pt)[
   #thm(variant: [Proposition 3 · Local derivative estimates])[
-    Let $L$ have positive order and real-analytic coefficients. Let $f$ be
-    real analytic and write $v_n=L^n f$. Suppose $sup_(n>=0) abs(v_n (x))<oo$
+    Let $L$ have positive order and real-analytic coefficients and let $f$ be
+    real analytic. Suppose $sup_(n>=0) abs((L^n f) (x))<oo$
     for every $x in RR$. Then for each compact interval $K ⊆ RR$, there exist
     $C,r>0$ such that
     $
-      norm(v_n^((q)))_K<=C q! r^(-q) quad (n,q >=0).
+      norm((L^n f)^((q)))_K<=C q! r^(-q) quad (n,q >=0).
     $
   ]
 ]
@@ -71,8 +71,7 @@ $
   Fix a compact interval $K ⊆ RR$ and a derivative order $j$. The bound from
   Proposition 3 is independent of $n$, so
   $
-    sup_(n>=0) norm(v_n^((j)))_K
-    = sup_(n>=0) norm((L^n f)^((j)))_K <= C j! r^(-j) < oo
+    sup_(n>=0) norm((L^n f)^((j)))_K <= C j! r^(-j) < oo
   $
   which proves $(suit.club)$.
 ]
