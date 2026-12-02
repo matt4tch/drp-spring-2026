@@ -9,7 +9,7 @@
   #set text(size: 21pt)
   We have
   $
-    g & =lim_(n->oo) L^(n+1) f                              && "(by definition of" g")" \
+    g & =lim_(n->oo) L (L^n f)                              && "(by definition of" g")" \
       & =lim_(n->oo) sum_(j=0)^m a_j dot (L^n f)^((j)) quad && ("applying" L "to" L^n f) \
       & =sum_(j=0)^m a_j dot lim_(n->oo) (L^n f)^((j)) quad && "(by linearity of limits)" \
       & limits(=)^? sum_(j=0)^m a_j dot g^((j))             && ("by" suit.spade) \
@@ -67,7 +67,7 @@ $
   ]
 ]
 #text(size: 19.5pt)[
-  Since $(L^n f) -> g$ pointwise (by $suit.spade$), the iterates are pointwise bounded.
+  Since $L^n f -> g$ pointwise, the iterates are pointwise bounded.
   Fix a compact interval $K ⊆ RR$ and a derivative order $j$. The bound from
   Proposition 3 is independent of $n$, so
   $
