@@ -1,5 +1,5 @@
 #import "@preview/touying:0.7.4": *
-#import "../../styles/slides.typ": thm
+#import "../../styles/paper.typ": thm
 
 = Generalizing the first-order result
 
@@ -31,7 +31,7 @@ Define $L_2:=D^3$. Its leading coefficient is identically $1$, so it is nowhere 
 
 == Strengthening the assumptions
 
-#thm(variant: [Theorem 1 · Analytic fixed-point limits])[
+#thm(variant: [Theorem 1 · Analytic fixed-point limits], numbering: none)[
   Let $m >=1$ and define
   $
     L=sum_(j=0)^m a_j D^j
