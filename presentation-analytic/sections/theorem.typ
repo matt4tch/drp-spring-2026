@@ -9,11 +9,11 @@
   #set text(size: 21pt)
   We have
   $
-    g & =lim_(n->oo) L (L^n f)                              && "(by definition of" g")" \
-      & =lim_(n->oo) sum_(j=0)^m a_j dot (L^n f)^((j)) quad && ("applying" L "to" L^n f) \
-      & =sum_(j=0)^m a_j dot lim_(n->oo) (L^n f)^((j)) quad && "(by linearity of limits)" \
-      & limits(=)^? sum_(j=0)^m a_j dot g^((j))             && ("by" suit.spade) \
-      & =L g                                                && ("by definition of" L)
+    g & =lim_(n->oo) L (L^n f)                                        && "(by definition of" g")" \
+      & =lim_(n->oo) sum_(j=0)^m a_j dot (L^n f)^((j)) quad           && ("applying" L "to" L^n f) \
+      & limits(=)^?sum_(j=0)^m a_j dot lim_(n->oo) (L^n f)^((j)) quad && "(by linearity of limits)" \
+      & limits(=)^? sum_(j=0)^m a_j dot g^((j))                       && ("by" suit.spade) \
+      & =L g                                                          && ("by definition of" L)
   $
   *What remains to prove.* $(L^n f)^((j)) -> g^((j))$ pointwise for all $0<=j<=m quad (suit.spade)$
 ]
