@@ -89,15 +89,22 @@ $
 
 == Taylor polynomial and derivative bound
 
-For each $N>=0$, define
-$
-  T_N (x)=sum_(q=0)^N frac(g^((q)) (x_0), q!)(x-x_0)^q.
-$
+#[
+  #set text(size: 21pt)
+  For $N>=0$, define $quad display(T_N (x):=sum_(q=0)^N frac(g^((q)) (x_0), q!)(x-x_0)^q)$.
 
-The derivative bound ($suit.heart$) with $q=N+1$ gives, for all $x in K$
-$
-  abs(g^((N+1))(x))<= norm(g^((N+1)))_K <= C (N+1)! r^(-(N+1))=:M
-$
+  #thm(variant: [Taylor's Theorem])[
+    If $g$ is $C^(N+1)$ and there is $M>0$ such that $abs(g^((N+1))(x))<=M$ for all $x in K$, then
+    $
+      abs(g(x)-T_N (x)) <= frac(M, (N+1)!) abs(x-x_0)^(N+1) quad (forall x in K).
+    $
+  ]
+
+  The derivative bound ($suit.heart$) with $q=N+1$ gives, for all $x in K$,
+  $
+    abs(g^((N+1))(x))<= norm(g^((N+1)))_K <= C (N+1)! r^(-(N+1))=:M.
+  $
+]
 
 == The limit equals its Taylor series locally
 
