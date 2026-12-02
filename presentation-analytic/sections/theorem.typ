@@ -15,7 +15,7 @@
       & limits(=)^? sum_(j=0)^m a_j dot g^((j))             && ("by" suit.spade) \
       & =L g                                                && ("by definition of" L)
   $
-  *What remains to prove.* $(L^n f)^((j)) -> g^(j)$ pointwise for all $0<=j<=m quad (suit.spade)$
+  *What remains to prove.* $(L^n f)^((j)) -> g^((j))$ pointwise for all $0<=j<=m quad (suit.spade)$
 ]
 
 // Presenter prompt: keep this as a roadmap; add a backup slide for a claim if needed.
