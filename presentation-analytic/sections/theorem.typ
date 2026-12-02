@@ -76,21 +76,16 @@ $
   which proves $(suit.club)$.
 ]
 
-== Derivative bounds for the limit
-
-Fix $x_0 in RR$ and $K=[x_0-s,x_0+s]$, where $s>0$.
-For each $q >= 0$,
-$
-      & g^((q)) =lim_(n->oo) (L^n f)^((q)) quad "uniformly on" K   && "(by Lemma 2)" \
-  ==> & norm(g^((q)))_K =lim_(n->oo) norm((L^n f)^((q)))_K         && "(by continuity of the sup seminorm)" \
-      & norm(g^((q)))_K <=C q! r^(-q) quad "("suit.heart.filled")" && "(by Lemma 3, for some" C,r>0")"
-$
-
-== Taylor polynomial and derivative bound
+== Taylor polynomial and remainder
 
 #[
   #set text(size: 21pt)
-  For $N>=0$, define $quad display(T_N (x):=sum_(q=0)^N frac(g^((q)) (x_0), q!)(x-x_0)^q)$.
+  Fix $x_0 in RR$ and $K=[x_0-s,x_0+s]$, where $s>0$.
+
+  For $N>=0$, define
+  $
+    display(T_N (x):=sum_(q=0)^N frac(g^((q)) (x_0), q!)(x-x_0)^q).
+  $
 
   #thm(variant: [Taylor's Theorem])[
     If $g$ is $C^(N+1)$ and there is $M>0$ such that $abs(g^((N+1))(x))<=M$ for all $x in K$, then
@@ -98,6 +93,18 @@ $
       abs(g(x)-T_N (x)) <= frac(M, (N+1)!) abs(x-x_0)^(N+1) quad (forall x in K).
     $
   ]
+]
+
+== Derivative bounds for the limit
+
+#[
+  #set text(size: 21pt)
+  For each $q >= 0$,
+  $
+        & g^((q)) =lim_(n->oo) (L^n f)^((q)) quad "uniformly on" K   && "(by Lemma 2)" \
+    ==> & norm(g^((q)))_K =lim_(n->oo) norm((L^n f)^((q)))_K         && "(by continuity of the sup seminorm)" \
+        & norm(g^((q)))_K <=C q! r^(-q) quad "("suit.heart.filled")" && "(by Lemma 3, for some" C,r>0")"
+  $
 
   The derivative bound ($suit.heart$) with $q=N+1$ gives, for all $x in K$,
   $
