@@ -32,12 +32,11 @@ Define $L_2:=D^3$. Its leading coefficient is identically $1$, so it is nowhere 
 == Strengthening the assumptions
 
 #thm(variant: [Theorem 1 · Analytic fixed-point limits], numbering: none)[
-  Let $m >=1$ and define
+  Let $L$ be a linear differential operator of positive order $m$, given by
   $
     L=sum_(j=0)^m a_j D^j
   $
-  where $a_0,dots,a_m$ are real analytic on $RR$ and $a_m$ is not
-  identically zero. If $f:RR->RR$ is real analytic and $L^n f$
+  where $a_0,dots,a_m$ are real analytic on $RR$. If $f:RR->RR$ is real analytic and $L^n f$
   converges pointwise to $g$, then
   + $L g=g$.
   + $g$ is real analytic.
