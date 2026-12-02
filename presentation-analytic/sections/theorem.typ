@@ -56,7 +56,7 @@ $
 == Uniform derivative bounds for the iterates
 
 #text(size: 18.5pt)[
-  #thm(variant: [Proposition 3 · Local derivative estimates])[
+  #thm(variant: [Lemma 3 · Local derivative estimates])[
     Let $L$ have positive order and real-analytic coefficients and let $f$ be
     real analytic. Suppose $sup_(n>=0) abs((L^n f) (x))<oo$
     for every $x in RR$. Then for each compact interval $K ⊆ RR$, there exist
@@ -69,7 +69,7 @@ $
 #text(size: 19.5pt)[
   Since $L^n f -> g$ pointwise, the iterates are pointwise bounded.
   Fix a compact interval $K ⊆ RR$ and a derivative order $j$. The bound from
-  Proposition 3 is independent of $n$, so
+  Lemma 3 is independent of $n$, so
   $
     sup_(n>=0) norm((L^n f)^((j)))_K <= C j! r^(-j) < oo
   $
@@ -81,9 +81,9 @@ $
 Fix $x_0 in RR$ and $K=[x_0-s,x_0+s]$, where $s>0$.
 For each $q >= 0$,
 $
-      & g^((q)) =lim_(n->oo) (L^n f)^((q)) quad "uniformly on" K   && "(by Lemma 3)" \
+      & g^((q)) =lim_(n->oo) (L^n f)^((q)) quad "uniformly on" K   && "(by Lemma 2)" \
   ==> & norm(g^((q)))_K =lim_(n->oo) norm((L^n f)^((q)))_K         && "(by continuity of the sup seminorm)" \
-      & norm(g^((q)))_K <=C q! r^(-q) quad "("suit.heart.filled")" && "(by Proposition 2, for some" C,r>0")"
+      & norm(g^((q)))_K <=C q! r^(-q) quad "("suit.heart.filled")" && "(by Lemma 3, for some" C,r>0")"
 $
 
 == Taylor polynomial and derivative bound
