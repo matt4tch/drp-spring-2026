@@ -38,7 +38,7 @@
   config-info(
     title: [Iteration of linear differential operators 2.0],
     author: [Jake Edmonstone, Matthew Tchouikine],
-    date: datetime.today(),
+    date: datetime(year: 2026, month: 12, day: 2),
     institution: [
       #emph[Mentor: Paul Cusson]
       #linebreak()
